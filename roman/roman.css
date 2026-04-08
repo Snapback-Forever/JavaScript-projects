@@ -1,0 +1,76 @@
+*,
+body,
+::before,
+::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    background-image: url(../roman/pictures/adam-lukomski-ja9VHwgcABo-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    margin-top: 3rem;
+    margin-bottom: 5rem;
+    animation-name: slide;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes slide {
+    0% {
+        translate: 100vw;
+    }
+
+    100% {
+        translate: -100vw;
+    }
+
+}
+
+button {
+    width: 15rem;
+    height: 4rem;
+    font-family: fantasy;
+    font-size: 1rem;
+    background-color: goldenrod;
+    border: .5rem solid goldenrod;
+    animation-name: color;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes color {
+    0% {
+        background-color: red;
+    }
+
+    100% {
+        background-color: purple;
+    }
+}
+
+input {
+    width: 15rem;
+    height: 4rem;
+    border: .5rem solid goldenrod;
+}
+
+#output {
+    margin-top: 2rem;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}

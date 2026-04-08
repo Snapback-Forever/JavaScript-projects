@@ -1,0 +1,110 @@
+*,
+body,
+::before,
+::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+     background-position: center;
+     background-size: contain;
+    background-image:url(../pokemon/pictures/Untitled.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+}
+
+#searchContainer {
+    width: 100vw;
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#pokemonStats{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pokemon-card{
+    background-color: rgba(245, 245, 245, 0.658);
+    width: 50vw;
+    padding: 1rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+h1 { 
+    background-color: rgba(0, 0, 0, 0.733);
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imgP {
+  border: 5px double red;
+}
+
+#imgP:hover{
+    animation-name: resize;
+    animation-duration: 20s;
+    animation-iteration-count: 1;
+}
+
+@keyframes resize {
+    0%{
+      
+    }
+    100%{
+          width: 20rem;
+        height: 20rem;
+    }
+}
+
+#search-button {
+    width: 20rem;
+    height: 2rem;
+background-color: goldenrod;
+}
+
+#search-input {
+    width: 20rem;
+    height: 4rem;
+}
+
+.pokemon-name{
+    font-variant: small-caps;
+    font-family: sans-serif;
+}
+
+.pokemon-id {
+  font-size: 1.2rem;
+}
+
+#stat {
+color: black;
+font-variant: small-caps;
+font-size: 1.5rem;
+font-family: fantasy;
+}
+
+li {
+   list-style: none; 
+   font-variant-caps: all-small-caps;
+   font-size: 1.5rem;
+}

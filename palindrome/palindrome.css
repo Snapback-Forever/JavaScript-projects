@@ -1,0 +1,15 @@
+*, html, body, ::before, ::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: red;
+
+}
+
+#palindromeContainer {
+    background-image: url(./pictures/cowboy.gif);
+    background-size: cover;
+}
